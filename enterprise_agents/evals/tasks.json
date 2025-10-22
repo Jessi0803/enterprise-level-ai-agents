@@ -1,0 +1,19 @@
+{
+  "tasks": [
+    {
+      "id": "crm_routing",
+      "input": "Find status of Acme Corp",
+      "expected_contains": "Acme"
+    },
+    {
+      "id": "ticket_triage",
+      "input": "Check latest support tickets",
+      "expected_contains": "T-"
+    },
+    {
+      "id": "bi_query",
+      "input": "Summarize regional revenue",
+      "expected_contains": "revenue"
+    }
+  ]
+}

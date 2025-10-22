@@ -1,0 +1,32 @@
+
+[project]
+name = "enterprise_agents"
+version = "1.0.0"
+description = "Enterprise-level LLM agent system for decision support and workflow automation."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+license = {text = "MIT"}
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "httpx",
+    "rich",
+    "pyyaml",
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "jinja2",
+    "tqdm",
+    "loguru"
+]
+
+[project.scripts]
+enterprise_agents = "enterprise_agents.cli:main"
+
+[tool.mypy]
+ignore_missing_imports = true
+
+[tool.ruff]
+line-length = 100

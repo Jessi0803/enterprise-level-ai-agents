@@ -1,0 +1,5 @@
+
+app_env: dev
+log_level: INFO
+model_backend: local:mock
+telemetry: true

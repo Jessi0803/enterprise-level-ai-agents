@@ -1,0 +1,14 @@
+
+fastapi
+uvicorn
+pydantic
+httpx
+rich
+pyyaml
+numpy
+pandas
+scikit-learn
+jinja2
+tqdm
+pytest
+loguru

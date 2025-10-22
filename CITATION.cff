@@ -1,0 +1,12 @@
+
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Enterprise-Level AI Agents: Leveraging Customized LLMs for Intelligent Decision Support and Workflow Automation"
+authors:
+  - family-names: "Your-Name"
+    given-names: "First"
+version: "1.0.0"
+date-released: "2025-10-22"
+doi: "10.0000/placeholder.doi"
+url: "https://example.com/enterprise-level-ai-agents"
+license: "MIT"
